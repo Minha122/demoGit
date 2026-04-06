@@ -1,0 +1,3 @@
+﻿  1132063.cpp
+C:\Users\uuu\source\repos\1132063\1132063\1132063.cpp(24,17): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  1132063.vcxproj -> C:\Users\uuu\source\repos\1132063\x64\Debug\1132063.exe
